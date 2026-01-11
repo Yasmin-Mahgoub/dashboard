@@ -1,0 +1,199 @@
+:root {
+  --main-color: #c6ebda;
+  --secondary-color: #e3f0e9;
+  --third-color: #20be73;
+  --forth-color:#393f3f;
+}
+body {
+  font-family: "Almarai", sans-serif;
+  overflow-x: hidden;
+  background-color: var(--main-color);
+}
+.navbar{
+  background-color: var(--secondary-color);
+}
+.sidebar {
+      position: fixed;
+      z-index: 100;
+      background-color: var(--secondary-color);
+    }
+
+    @media (max-width: 767.98px) {
+      .sidebar {
+        top: 5rem;
+      }
+    }
+
+    .form-control-dark::placeholder {
+      color: rgba(150, 149, 149, 0.6);
+    }
+
+    .form-control-dark:focus {
+      background-color: #fff !important;
+      color: #212529 !important;
+    }
+    .nav-link.active{
+      background-color: var(--third-color);
+      color: #fff;
+      border-radius: 10px;
+      width: 100%;
+    }
+    ul .nav-item a{
+      color:var(--forth-color);
+    }
+    .search-form{
+      background-color: var(--secondary-color);
+    }
+    .offcanvas-title{
+      color:var(--forth-color) ;
+    }
+
+.sidebar-sticky{
+  position: relative;   /* REQUIRED */
+  height: calc(100vh - 48px); /* REQUIRED */
+}
+
+.logout-nav{
+  position: absolute;   /* REQUIRED */
+  bottom: 10%;            /* NOW IT WORKS */
+  width: 100%;
+}
+.profile-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  padding: 12px 16px;
+  border-radius: 14px;
+  width: 260px;
+  float: left;
+}
+
+.profile-text {
+  color:#fff ;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #c9f1e5, #7bc0a1);
+    width: 100%;
+    border-top-right-radius: 25px;
+    /* height: 60px; */
+    border-bottom-right-radius: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.profile-text .welcome {
+  font-size: 14px;
+  display: block;
+  padding-right: 30%;
+}
+
+.profile-text .name {
+  font-size: 18px;
+  font-weight: 700;
+  padding-right: 30%;
+}
+
+.profile-img {
+  width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin-left: -20%;
+    z-index: 2;
+    background-color: var(--secondary-color);
+}
+.nav-link:hover{
+  color: var(--third-color);
+  color: #fff;
+}
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.prof-details{
+  display: flex;
+}
+.profile-container {
+  position: relative;
+  width: 80px; /* profile size */
+  height: 80px;
+  
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;
+ 
+}
+
+.edit-icon {
+  position: relative;
+    bottom: 15%;
+    right: 28%;
+    background-color: #fff;
+    border-radius: 50%;
+    padding: 6px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.edit-icon svg {
+  font-size: 14px;
+  color: #0f5132;
+}
+.prof-text{
+  padding: 15px;
+  color: #0f5132;
+}
+.prof-text .job{
+  font-weight: 200;
+}
+.user-status{
+  color: #fff;
+ 
+  width: 100%;
+  height: 20px;
+  text-align: right;
+  border-radius: 5px;
+}
+.user-status span{
+  font-weight: 150;
+  font-size: 10px;
+   background-color: var(--third-color);
+   padding: 4px;
+   border-radius: 5px 8px;
+}
+.dash-form label{
+  font-size: 10px;
+  color: #5d5f5f;
+}
+.dash-form{
+  width: 70%;
+}
+.input-group-append {
+  cursor: pointer;
+}
+.line{
+  width: 80%;
+}
+.submit-btn{
+  background-color: var(--third-color);
+  color: #fff;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 25px;
+}
+.submit-btn:hover{
+  background-color: #0f5132;
+  color: #fff;
+}
+.canvas1 svg {
+  font-size: 22px;
+  color: #0f5132;
+  
+}

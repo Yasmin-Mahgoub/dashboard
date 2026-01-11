@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Med Guide</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css.map" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <link rel="icon" type="image/png" href="./img/HPI logotest.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200;300;400;500;600&family=Comfortaa:wght@300;400;500&family=Poppins:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+      <!-- Top Navbar -->
+  <nav class="navbar  sticky-top  flex-md-nowrap p-1 shadow">
+    <!-- Sidebar Toggle Button -->
+    <button class="btn canvas1 btn-outline-light d-md-none"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mobileSidebar"
+        aria-controls="mobileSidebar">
+  <i class="fa-solid fa-bars"></i>
+</button>
+
+    <a class="navbar-brand col-sm-3 col-md-2 me-0 px-3" href="#">Dashboard Financial </a>
+    
+    <input class="form-control  w-100 search-form border-0" type="text" placeholder="بحث..." aria-label="Search">
+    
+    
+  </nav>
+    <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar (desktop) -->
+      <nav class="col-md-2 d-none d-md-block  sidebar bottom-0 top-0 left-0 py-5 px-2">
+        <div class="sidebar-sticky position-relative overflow-auto vh-100 pt-1" style="height:calc(100vh - 48px);">
+          
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link active   rounded" href="#">
+                <i class="fa-solid fa-house"></i>  الصفحه الرئيسية 
+              </a>
+            </li>
+            <li class="nav-item"><a class="nav-link  link-opacity-75-hover" href="#"><i class="fa-solid fa-users"></i> العملاء</a></li>
+            <li class="nav-item"><a class="nav-link  link-opacity-75-hover" href="#"><i class="fa-solid fa-person"></i> المندوبين</a></li>
+            <li class="nav-item"><a class="nav-link  link-opacity-75-hover" href="#"><i class="fa-solid fa-coins"></i> الحسابات</a></li>
+            <li class="nav-item"><a class="nav-link  link-opacity-75-hover" href="#"><i class="fa-solid fa-file"></i> التقارير</a></li>
+            <li class="nav-item"><a class="nav-link  link-opacity-75-hover" href="#"><i class="fa-solid fa-lock"></i> الاذونات</a></li>
+          </ul>
+          <ul class="nav logout-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa-solid fa-power-off"></i> تسجيل خروج
+            </a>
+          </li>
+        </ul>
+          
+        </div>
+      </nav>
+
+      <!-- Offcanvas Sidebar (mobile) -->
+      <div class="offcanvas offcanvas-start  text-light " tabindex="-1" id="mobileSidebar">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title">Dashboard Financial</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="nav flex-column">
+            <li class="nav-item"><a class="nav-link " href="#"><i class="fa-solid fa-users"></i> العملاء</a></li>
+            <li class="nav-item"><a class="nav-link " href="#"><i class="fa-solid fa-person"></i> المندوبين</a></li>
+            <li class="nav-item"><a class="nav-link " href="#"><i class="fa-solid fa-coins"></i> الحسابات</a></li>
+            <li class="nav-item"><a class="nav-link " href="#"><i class="fa-solid fa-file"></i> التقارير</a></li>
+            <li class="nav-item"><a class="nav-link " href="#"><i class="fa-solid fa-lock"></i> الاذونات</a></li>
+            
+          </ul>
+          <ul class="nav logout-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa-solid fa-power-off"></i> تسجيل خروج
+            </a>
+          </li>
+        </ul>
+        </div>
+      </div>
+       <div class="">
+         <div class="profile-card">
+          <div class="profile-img">
+            <img src="img/user.png" alt="Profile">
+          </div>
+          <div class="profile-text">
+            <span class="welcome">مرحبا</span>
+            <strong class="name">محمد</strong>
+          </div>
+
+          
+        </div>
+       </div>
+       
+       <main class="col-md-10 ms-sm-auto px-4">
+        <div class="prof-details">
+          <div class="profile-container">
+        <img src="img/person.jpg" alt="Profile" class="profile-pic">
+        <label class="edit-icon">
+          <i class="fa-solid fa-file-pen"></i>
+          <input type="file" style="display:none;">
+        </label>
+      </div>
+       <div class="prof-text">
+            
+            <h5 class="name">أيمن جلال عبدالباسط</h5>
+            <span class="job">مهندس بالمحاجر</span>
+            <div class="user-status">
+              <span> نشط </span>
+            </div>
+          </div>
+       </div>
+      <div class="row dash-form">
+          
+            <div class="col-md-5 mb-3">
+              <label for="First name"> كود </label>
+              <input type="text" class="form-control" placeholder="" aria-label="First name">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="La\st name"> نوع الكارت </label>
+              <input type="text" class="form-control" placeholder="" aria-label="Last name">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="work"> جهة العمل </label>
+              <input type="text" class="form-control" placeholder="" aria-label="work">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="job">  المهنة </label>
+              <input type="text" class="form-control" placeholder="" aria-label="job">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="phone">  المهنة </label>
+              <input type="text" class="form-control" placeholder="" aria-label="phone">
+            </div>
+            
+          <div class="col-md-5 mb-3">
+             <label for="government">المحافظة</label>
+              <select class="form-select">
+              <option>اختر المحافظة</option>
+              <option>القاهرة</option>
+              <option>الاسكندرية </option>
+              <option> الفيوم</option>
+              <option>بني سويف</option>
+              <option>السويس</option>
+              <option>المنيا</option>
+              <option>أسيوط</option>
+              <option>سوهاج </option>
+            </select>
+          </div>
+          <div class="col-md-5 mb-3">
+             <label for="town">المركز</label>
+              <select class="form-select">
+              <option>اختر المركز</option>
+              <option>القاهرة</option>
+              <option>الاسكندرية </option>
+              <option> الفيوم</option>
+              <option>بني سويف</option>
+              <option>السويس</option>
+              <option>المنيا</option>
+              <option>أسيوط</option>
+              <option>سوهاج </option>
+            </select>
+          </div>
+          <div class="col-md-5 mb-3">
+              <label for="area">  الحي </label>
+              <input type="text" class="form-control" placeholder="" aria-label="area">
+            </div>
+         <div class="col-md-5 mb-3">
+          <label class="col-form-label">تاريخ الاشتراك</label>
+
+          <div class="input-group">
+            <input type="text" id="date" class="form-control">
+            <span class="input-group-text bg-light">
+              <i class="fa fa-calendar"></i>
+            </span>
+          </div>
+        </div>
+
+    <hr class="line">
+    <div class="col-md-5 mb-3">
+              <label for="father">  الأب </label>
+              <input type="text" class="form-control" placeholder="" aria-label="father">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="mother">  الأم </label>
+              <input type="text" class="form-control" placeholder="" aria-label="mother">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="wife">  الزوجه </label>
+              <input type="text" class="form-control" placeholder="" aria-label="wife">
+            </div>
+            <div class="col-md-5 mb-3">
+              <label for="brother">  الأخوات </label>
+              <input type="text" class="form-control" placeholder="" aria-label="brother">
+            </div>
+            <hr class="line">
+            <div class="col-md-4 mb-3">
+              <label for="fees">  سدد </label>
+              <input type="text" class="form-control" placeholder="أدخل قيمة الاشتراك" aria-label="fees">
+            </div>
+            <div class="col-md-4 mb-3">
+              <label for="discount">  سدد </label>
+              <input type="text" class="form-control" placeholder="كوبون الخصم" aria-label="discount">
+            </div>
+             <div class="col-md-4 mb-3">
+              <a class="btn submit-btn" href="#" role="button">ادفع</a>
+            </div>
+         </div>
+        
+        
+      </div>
+
+      
+    </main>
+     
+     
+   
+  
+   
+   
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"
+    />
+    
+    <!--footer start-->
+   
+    <!--footer End-->
+   <script>
+document.addEventListener("DOMContentLoaded", function () {
+  flatpickr("#date", {
+    dateFormat: "Y-m-d"
+  });
+});
+</script>
+   </script>
+    <script src="./js/all.min.js"></script>
+    <script src="https://use.fontawesome.com/1744f3f671.js"></script>
+    <script src="./js/jquery-migrate-3.4.0.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js.map"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
